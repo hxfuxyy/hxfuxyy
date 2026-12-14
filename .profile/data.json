@@ -1,7 +1,7 @@
 {
- "key": "3950fe23",
+ "key": "c7c0febe",
  "stars": 35,
- "contributions": 158,
+ "contributions": 154,
  "repos": 20,
  "followers": 3,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 2,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
