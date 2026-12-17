@@ -1,5 +1,5 @@
 {
- "key": "bd8850fb",
+ "key": "fd04389a",
  "stars": 35,
  "contributions": 154,
  "repos": 20,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
