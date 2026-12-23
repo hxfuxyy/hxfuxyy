@@ -1,63 +1,63 @@
 {
- "key": "d7a04b13",
- "stars": 36,
- "contributions": 154,
- "repos": 20,
+ "key": "48227166",
+ "stars": 38,
+ "contributions": 727,
+ "repos": 21,
  "followers": 6,
  "languages": [
   [
    "C",
-   20192349
+   30656140
   ],
   [
    "Python",
-   7157286
-  ],
-  [
-   "Assembly",
-   478387
+   7956287
   ],
   [
    "C++",
-   329174
-  ],
-  [
-   "Kotlin",
-   191800
-  ],
-  [
-   "Java",
-   116828
+   2887128
   ],
   [
    "Objective-C",
-   82590
+   824120
+  ],
+  [
+   "LLVM",
+   530250
+  ],
+  [
+   "Assembly",
+   488575
+  ],
+  [
+   "Java",
+   264979
   ]
  ],
  "days": [
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 6,
     "today": false
    },
    {
-    "c": 0,
+    "c": 39,
     "day": 7,
     "today": false
    },
    {
-    "c": 0,
+    "c": 54,
     "day": 8,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 9,
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 10,
     "today": false
    },
@@ -84,22 +84,22 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 46,
     "day": 15,
     "today": false
    },
    {
-    "c": 0,
+    "c": 16,
     "day": 16,
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 17,
     "today": false
    },
    {
-    "c": 0,
+    "c": 30,
     "day": 18,
     "today": false
    },
@@ -111,22 +111,22 @@
   ],
   [
    {
-    "c": 0,
+    "c": 12,
     "day": 20,
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 21,
     "today": false
    },
    {
-    "c": 0,
+    "c": 88,
     "day": 22,
     "today": false
    },
    {
-    "c": 0,
+    "c": 17,
     "day": 23,
     "today": true
    },
@@ -136,8 +136,8 @@
   ]
  ],
  "streak": {
-  "current": 0,
-  "longest": 3
+  "current": 4,
+  "longest": 17
  },
  "pins": [],
  "all": [
@@ -176,6 +176,23 @@
    "stars": 4,
    "language": "C",
    "topics": []
+  },
+  {
+   "name": "iPadOS-nabu",
+   "url": "https://github.com/hxfuxyy/iPadOS-nabu",
+   "text": "HakiOS — Native iPadOS (27.2 & 18.6.2) on Xiaomi Pad 5 (nabu, SM8150) via XNU + Adreno 640 Metal",
+   "fork": false,
+   "stars": 2,
+   "language": "C",
+   "topics": [
+    "hakios",
+    "ipados",
+    "nabu",
+    "sm8150",
+    "uefi",
+    "xiaomi-pad-5",
+    "xnu"
+   ]
   },
   {
    "name": "Flasher_Builder",
