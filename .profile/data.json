@@ -1,17 +1,17 @@
 {
- "key": "9294b038",
- "stars": 42,
- "contributions": 733,
- "repos": 22,
+ "key": "84ce166b",
+ "stars": 43,
+ "contributions": 734,
+ "repos": 21,
  "followers": 6,
  "languages": [
   [
    "C",
-   30656140
+   30656243
   ],
   [
    "Python",
-   7956287
+   7955532
   ],
   [
    "C++",
@@ -126,17 +126,21 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 22,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 17
  },
  "pins": [],
@@ -173,7 +177,7 @@
    "url": "https://github.com/hxfuxyy/iPadOS-nabu",
    "text": "HakiOS — Native iPadOS (27.2 & 18.6.2) on Xiaomi Pad 5 (nabu, SM8150) via XNU + Adreno 640 Metal",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "C",
    "topics": [
     "hakios",
@@ -192,15 +196,6 @@
    "fork": false,
    "stars": 4,
    "language": "C",
-   "topics": []
-  },
-  {
-   "name": "Telegram-iOS",
-   "url": "https://github.com/hxfuxyy/Telegram-iOS",
-   "text": "Supercharged Telegram fork for iOS from original creator of Nicegram",
-   "fork": true,
-   "stars": 0,
-   "language": "Swift",
    "topics": []
   },
   {
