@@ -1,21 +1,25 @@
 {
- "key": "b1bb489a",
- "stars": 47,
- "contributions": 767,
+ "key": "b971fdfb",
+ "stars": 49,
+ "contributions": 769,
  "repos": 21,
  "followers": 6,
  "languages": [
   [
    "C",
-   30713465
+   30833835
   ],
   [
    "Python",
-   7969272
+   7985012
   ],
   [
    "C++",
-   2899687
+   2900877
+  ],
+  [
+   "Objective-C++",
+   1071947
   ],
   [
    "Objective-C",
@@ -28,10 +32,6 @@
   [
    "Assembly",
    488575
-  ],
-  [
-   "Java",
-   254398
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 16,
+    "c": 18,
     "day": 25,
     "today": true
    },
@@ -168,20 +168,11 @@
    ]
   },
   {
-   "name": "InfinityX-XiaomiPad5",
-   "url": "https://github.com/hxfuxyy/InfinityX-XiaomiPad5",
-   "text": "",
-   "fork": false,
-   "stars": 12,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "iPadOS-nabu",
    "url": "https://github.com/hxfuxyy/iPadOS-nabu",
    "text": "HakiOS — Native iPadOS (27.2 & 18.6.2) on Xiaomi Pad 5 (nabu, SM8150) via XNU + Adreno 640 Metal",
    "fork": false,
-   "stars": 11,
+   "stars": 13,
    "language": "C",
    "topics": [
     "hakios",
@@ -192,6 +183,15 @@
     "xiaomi-pad-5",
     "xnu"
    ]
+  },
+  {
+   "name": "InfinityX-XiaomiPad5",
+   "url": "https://github.com/hxfuxyy/InfinityX-XiaomiPad5",
+   "text": "",
+   "fork": false,
+   "stars": 12,
+   "language": null,
+   "topics": []
   },
   {
    "name": "ios-macan",
