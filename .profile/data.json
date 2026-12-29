@@ -1,6 +1,6 @@
 {
- "key": "bd7b58b8",
- "stars": 57,
+ "key": "ecf1d981",
+ "stars": 58,
  "contributions": 761,
  "repos": 21,
  "followers": 7,
@@ -160,7 +160,7 @@
    "url": "https://github.com/hxfuxyy/iPadOS-nabu",
    "text": "HakiOS — Native iPadOS (27.2 & 18.6.2) on Xiaomi Pad 5 (nabu, SM8150) via XNU + Adreno 640 Metal",
    "fork": false,
-   "stars": 19,
+   "stars": 20,
    "language": "C",
    "topics": [
     "hakios",
