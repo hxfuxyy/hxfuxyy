@@ -1,8 +1,8 @@
 {
- "key": "e8901c43",
+ "key": "aa477d22",
  "stars": 59,
- "contributions": 774,
- "repos": 21,
+ "contributions": 775,
+ "repos": 22,
  "followers": 7,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 17
  },
  "pins": [],
@@ -192,6 +192,15 @@
    "fork": false,
    "stars": 4,
    "language": "C",
+   "topics": []
+  },
+  {
+   "name": "jinsb",
+   "url": "https://github.com/hxfuxyy/jinsb",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Assembly",
    "topics": []
   },
   {
